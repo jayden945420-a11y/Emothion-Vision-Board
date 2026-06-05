@@ -1,0 +1,6 @@
+{
+  "name": "감성 비전 보드",
+  "description": "2026년 나의 꿈과 다짐을 따뜻하고 감성적으로 담아내는 공간",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
